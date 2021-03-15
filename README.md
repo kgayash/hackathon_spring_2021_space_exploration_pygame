@@ -1,8 +1,7 @@
 # hackathon2021
 Prize winning submission for Youngwonks Spring Hackathon Theme Project
 
-I am Krrish Gayash and I am 7 years old
-2nd Grade Student
+I am Krrish Gayash and I am 7 years old (2nd Grade Student)
 
 Theme - Space Exploration
 pygame based innteractive game
